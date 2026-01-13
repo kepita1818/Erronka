@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | RF-2000 - Learning Factory</title>
+  <meta name="description" content="Solicita demo y presupuesto de RF-2000. Respuesta rápida. Indica volumen mensual y ubicación." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/contacto.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="index.html#top" aria-label="Learning Factory, inicio">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">Learning Factory</span>
+        <span class="brand__model">RF-2000</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Navegación principal">
+        <a class="nav__link" href="index.html#maquina">La máquina</a>
+        <a class="nav__link" href="index.html#beneficios">Ventajas</a>
+        <a class="nav__link" href="index.html#precios">Precios</a>
+        <a class="nav__link" href="index.html#faq">FAQ</a>
+        <a class="nav__link" href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+
+      <div class="header__cta">
+        <a class="btn btn--primary btn--sm" href="#contacto">Enviar solicitud</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contactPage" aria-labelledby="contacto-title">
+      <div class="container contactPage__grid">
+        <div class="contactPage__copy">
+          <h1 class="contactPage__title" id="contacto-title">Pedir demo / presupuesto</h1>
+          <p class="contactPage__subtitle">
+            Respuesta en menos de 2 horas laborables. Indica tu volumen mensual y ubicación.
+          </p>
+
+          <div class="contactPage__chips">
+            <span class="chip">Financiación</span>
+            <span class="chip">Instalación</span>
+            <span class="chip">Soporte remoto</span>
+          </div>
+
+          <div class="contactPage__direct">
+            <div class="contactDirect">
+              <div class="contactDirect__item">
+                <strong class="contactDirect__label">Teléfono</strong>
+                <a class="contactDirect__link" href="tel:+34910111213">+34 910 111 213</a>
+              </div>
+              <div class="contactDirect__item">
+                <strong class="contactDirect__label">Email</strong>
+                <a class="contactDirect__link" href="mailto:hola@learningfactory.com">hola@learningfactory.com</a>
+              </div>
+              <div class="contactDirect__item">
+                <strong class="contactDirect__label">Ubicación</strong>
+                <span class="contactDirect__text">Madrid, España</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="form contactPage__form" id="lead-form">
+          <div class="form__grid">
+            <label class="field">
+              <span class="field__label">Empresa</span>
+              <input class="field__input" name="empresa" required placeholder="Nombre de empresa" autocomplete="organization" />
+            </label>
+
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" name="email" type="email" required placeholder="tu@empresa.com" autocomplete="email" />
+            </label>
+
+            <label class="field">
+              <span class="field__label">Teléfono</span>
+              <input class="field__input" name="telefono" type="tel" required placeholder="+34 ..." autocomplete="tel" />
+            </label>
+
+            <label class="field">
+              <span class="field__label">Pack</span>
+              <select class="field__input" name="pack" required>
+                <option value="" selected disabled>Selecciona</option>
+                <option>Estándar</option>
+                <option>Premium</option>
+                <option>Enterprise</option>
+              </select>
+            </label>
+
+            <label class="field field--full">
+              <span class="field__label">Mensaje</span>
+              <textarea class="field__input field__textarea" name="mensaje" rows="5"
+                placeholder="Volumen mensual, tipos de plástico, ubicación, etc."></textarea>
+            </label>
+
+            <div class="form__actions field--full">
+              <button class="btn btn--primary btn--block" type="submit">Enviar solicitud</button>
+              <p class="form__hint">Al enviar aceptas ser contactado para la demo.</p>
+              <p class="form__hint"><a href="index.html#precios">Volver a precios</a></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer igual que index -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__col footer__brand">
+          <div class="footer__logo">
+            <span class="footer__logoMark" aria-hidden="true"></span>
+            <div>
+              <div class="footer__logoText">Learning Factory</div>
+              <div class="footer__logoSub">RF-2000 · Reciclaje industrial</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">MENÚ</h4>
+          <ul class="footer__list">
+            <li><a href="index.html#maquina">La máquina</a></li>
+            <li><a href="index.html#beneficios">Ventajas</a></li>
+            <li><a href="index.html#precios">Precios</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">UBICACIONES</h4>
+          <ul class="footer__list footer__list--icons">
+            <li>
+              <span class="icon icon--pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11z"></path>
+                  <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+              </span>
+              Madrid, España
+            </li>
+            <li>
+              <span class="icon icon--pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11z"></path>
+                  <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+              </span>
+              Buenos Aires, Argentina
+            </li>
+            <li>
+              <span class="icon icon--pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11z"></path>
+                  <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+              </span>
+              Valencia, España
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__contact">
+          <div class="footer__contactItem">
+            <span class="icon icon--pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+            </span>
+            <div>
+              <div class="footer__contactMain">Calle Ejemplo 123</div>
+              <div class="footer__contactSub">Madrid, España</div>
+            </div>
+          </div>
+
+          <div class="footer__contactItem">
+            <span class="icon icon--phone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1A19.5 19.5 0 0 1 3.2 10.8 19.8 19.8 0 0 1 .1 2.2 2 2 0 0 1 2.1 0h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .8 3a2 2 0 0 1-.5 2.1L6.1 8.1a16 16 0 0 0 9.8 9.8l1.2-1.2a2 2 0 0 1 2.1-.5c1 .4 2 .6 3 .8a2 2 0 0 1 1.7 1.9z"></path>
+              </svg>
+            </span>
+            <a class="footer__contactLink" href="tel:+34910111213">+34 910 111 213</a>
+          </div>
+
+          <div class="footer__contactItem">
+            <span class="icon icon--mail" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16v16H4z"></path>
+                <path d="M22 6l-10 7L2 6"></path>
+              </svg>
+            </span>
+            <a class="footer__contactLink" href="mailto:hola@learningfactory.com">hola@learningfactory.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>© 2026 Learning Factory · RF-2000 · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a></p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
